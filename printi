@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printify Works - 3D Prints</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:linear-gradient(90deg, red, orange, yellow, green, blue, pink);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:orange;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+background:white;
+padding:40px;
+margin-top:20px;
+border-radius:10px;
+}
+
+h2{
+color:#333;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:#fafafa;
+border-radius:10px;
+padding:20px;
+text-align:center;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+.kingsday{
+background:orange;
+color:white;
+}
+
+footer{
+margin-top:30px;
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Printify Works</h1>
+<p>Unieke 3D prints voor iedereen</p>
+</header>
+
+<nav>
+<a href="#uitgelicht">Uitgelicht</a>
+<a href="#nieuw">Nieuw</a>
+<a href="#deals">Combi Deals</a>
+<a href="#koningsdag">Koningsdag</a>
+</nav>
+
+<section id="uitgelicht">
+<h2>⭐ Uitgelichte 3D Prints</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>3D Dragon</h3>
+<p class="price">€12</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Controller Stand</h3>
+<p class="price">€8</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Phone Holder</h3>
+<p class="price">€6</p>
+</div>
+
+</div>
+</section>
+
+<section id="nieuw">
+<h2>🆕 Nieuwe Prints</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Articulated Snake</h3>
+<p class="price">€10</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Mini Robot</h3>
+<p class="price">€9</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="deals">
+<h2>🎁 Combi Deals</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Desk Set</h3>
+<p>Phone holder + pen holder</p>
+<p class="price">€12</p>
+</div>
+
+<div class="card">
+<h3>Gaming Pack</h3>
+<p>Controller stand + headset hook</p>
+<p class="price">€15</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="koningsdag" class="kingsday">
+<h2>👑 Koningsdag Specials</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Oranje Leeuw</h3>
+<p>Special edition 3D print</p>
+<p class="price">€7</p>
+</div>
+
+<div class="card">
+<h3>Koningsdag Keychain</h3>
+<p>Limited edition</p>
+<p class="price">€3</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Printify Works</p>
+</footer>
+
+</body>
+</html>
